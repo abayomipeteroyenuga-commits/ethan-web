@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-labelledby="title desc">
+<title id="title">Ethan Digitals</title><desc id="desc">Ethan Digitals logo in navy, blue and gold.</desc>
+<defs><linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071a67"/><stop offset=".55" stop-color="#075be0"/><stop offset="1" stop-color="#071a55"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffd21a"/><stop offset="1" stop-color="#d88700"/></linearGradient></defs>
+<rect width="900" height="900" fill="#fff"/>
+<g fill="#071a67"><rect x="225" y="65" width="36" height="36"/><rect x="170" y="115" width="36" height="36"/><rect x="280" y="115" width="36" height="36"/><rect x="225" y="165" width="36" height="36"/><rect x="155" y="215" width="36" height="36"/><rect x="205" y="260" width="36" height="36"/></g>
+<path fill="url(#blue)" d="M255 205h245l-58 74H330v58h112l-38 72H330v67h114v75H255z"/>
+<path fill="url(#blue)" d="M510 205h91c120 0 193 76 193 178 0 102-76 168-190 168H445l78-75h77c61 0 101-35 101-94 0-59-40-101-103-101h-88z"/>
+<path d="M632 320l76 49-76 49z" fill="url(#gold)" stroke="#d68b00" stroke-width="5" stroke-linejoin="round"/>
+<path d="M236 414c-74 91-38 154 63 158 111 4 228-42 345-128-88 105-239 172-360 164-127-9-150-93-48-194z" fill="url(#gold)"/>
+<text x="450" y="682" font-family="Arial,Helvetica,sans-serif" font-size="104" font-weight="900" letter-spacing="2" text-anchor="middle" fill="#071a67">ETHAN</text>
+<text x="450" y="780" font-family="Arial,Helvetica,sans-serif" font-size="104" font-weight="900" letter-spacing="-2" text-anchor="middle" fill="url(#blue)">DIGITALS</text>
+<path d="M240 802 Q450 750 660 802" fill="none" stroke="url(#gold)" stroke-width="9"/>
+<path d="M80 850h74m592 0h74" stroke="url(#gold)" stroke-width="6" stroke-linecap="round"/>
+<text x="450" y="861" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#071a67">Technology  •  Innovation  •  Digital Solutions</text>
+</svg>
