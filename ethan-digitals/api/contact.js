@@ -8,12 +8,20 @@ export default async function handler(req, res) {
   }
   const origin = req.headers.origin;
   const allowed = new Set([
-    "https://ethan-digitals.vercel.app",
-    "https://ethandigitals.com",
-    "https://www.ethandigitals.com"
+    "https://ethandigitals.org",
+    "https://www.ethandigitals.org",
+    "https://ethan-digitals.vercel.app"
   ]);
   if (origin && !allowed.has(origin)) return res.status(403).json({ error: "Origin not allowed." });
-  const body = typeof req.body === "string" ? JSON.parse(req.body) : (req.body || {});
+  let body = req.body || {};
+  try {
+    if (typeof body === "string") body = JSON.parse(body);
+  } catch {
+    return res.status(400).json({ error: "Invalid request body." });
+  }
+  if (!body || typeof body !== "object" || Array.isArray(body)) {
+    return res.status(400).json({ error: "Invalid request body." });
+  }
   const clean = value => String(value || "").trim();
   const name = clean(body.name), email = clean(body.email), organisation = clean(body.organisation);
   const service = clean(body.service), message = clean(body.message);
